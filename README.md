@@ -79,3 +79,4 @@ No logo file was provided in this session — the nav currently renders
 "MARVETICS" as text. Drop the real logo into `public/` and swap it into
 `components/nav.tsx` and `components/footer.tsx` (plus generate a
 favicon) when you have the asset.
+"# marvetics-solutions-website" 
